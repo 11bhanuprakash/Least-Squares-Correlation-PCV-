@@ -1,4 +1,6 @@
 📷 Photogrammetric Computer Vision – Least Squares Correlation
+
+
 📌 Project Overview
 
 This project was developed as part of the Photogrammetric Computer Vision course during my Master’s studies. The main objective is to perform geometric alignment of images using a Least Squares Correlation (LSC) approach with an affine transformation model.
